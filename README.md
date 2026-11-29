@@ -1,6 +1,6 @@
 # camdenadams.xyz
 
-Static personal website for Camden Luke Adams, designed for GitHub Pages and the custom domain `camdenadams.xyz`.
+Static personal website for Camden Adams, designed for GitHub Pages and the custom domain `camdenadams.xyz`.
 
 ## Publish with GitHub Pages
 

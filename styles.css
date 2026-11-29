@@ -23,6 +23,7 @@
   --space-7: 7rem;
 
   --radius-sm: 2px;
+  --radius-image: 14px;
   --content-width: 70rem;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
@@ -122,7 +123,7 @@ h1 {
   display: block;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-image);
 }
 
 .details {
